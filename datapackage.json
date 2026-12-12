@@ -317,7 +317,7 @@
             "y": "v",
             "text": "label",
             "dx": 0,
-            "dy": -10,
+            "dy": 18,
             "textAnchor": "end",
             "fill": "#2563eb"
           },
@@ -334,7 +334,7 @@
             "y": "v",
             "text": "label",
             "dx": 0,
-            "dy": 18,
+            "dy": -10,
             "textAnchor": "end",
             "fill": "#111827"
           },
