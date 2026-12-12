@@ -70,6 +70,10 @@ if (years.size !== 24 || Math.min(...years) !== 2000 || Math.max(...years) !== 2
 if (new Set(countries.map((r) => r.iso3)).size !== 185) fail("expected 185 countries");
 if (countries.length !== 185 * 24) fail("expected a full country-year grid");
 if (aggs.filter((r) => r.level === "world").length !== 24) fail("world rows");
+if (aggs.filter((r) => r.level === "WHO region").length !== 6 * 24) fail("WHO region rows");
+if (aggs.filter((r) => r.level === "World Bank income group").length !== 4 * 24) fail("income group rows");
+if (n2021.length < 190 || new Set(n2021.map((r) => r.iso3)).size !== n2021.length) fail("2021 counts: too few or duplicate countries");
+for (const r of n2021) if (!(r.deaths >= 0) || (r.deaths_low !== "" && !(r.deaths_low <= r.deaths && r.deaths <= r.deaths_high))) fail(`2021 count ${r.iso3}`);
 const total = n2021.reduce((s, r) => s + r.deaths, 0);
 if (total < 1.1e6 || total > 1.3e6) fail(`2021 deaths total ${total}`);
 for (const r of [...countries, ...aggs]) if (r.deaths_per_100k_low !== "" && !(r.deaths_per_100k_low <= r.deaths_per_100k && r.deaths_per_100k <= r.deaths_per_100k_high)) fail(`bounds ${r.name ?? r.country} ${r.year}`);
