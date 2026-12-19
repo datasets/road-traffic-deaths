@@ -1,7 +1,7 @@
 {
   "name": "road-traffic-deaths",
   "title": "Road Traffic Deaths by Country",
-  "description": "Road traffic death rates for 185 countries, 2000 to 2023, from the World Health Organization, with the world, WHO regions and income groups. About 1.2 million people died on the roads in 2021. The world rate fell by a fifth since 2000; Europe's fell by more than half, to 6.5 per 100,000, while Africa's is 19.",
+  "description": "About 1.2 million people died on the roads in 2021. The world rate fell by a fifth since 2000; Europe's fell by more than half, to 6.5 per 100,000, while Africa's is 19. Road traffic death rates for 185 countries, 2000 to 2023, from the World Health Organization, with the world, WHO regions and income groups.",
   "status": "structured",
   "version": "2026.12.0",
   "keywords": [
