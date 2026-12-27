@@ -2,9 +2,9 @@ About 1.2 million people died on the world's roads in 2021, by the World Health 
 
 ## What stands out
 
-- **The world rate fell by a fifth; Europe's by more than half.** Road deaths per 100,000 people fell from 19.3 in 2000 to 15.2 in 2023 worldwide. Europe went from 15.5 to 6.5, Africa from 26.3 to 19.3, and the Americas barely moved (15.9 to 15.3).
+- **The world rate fell by a fifth; Europe's by more than half.** Road deaths per 100,000 people fell from 19.3 in 2000 to 15.2 in 2023 worldwide. Europe went from 15.5 to 6.5, Africa from 26.3 to 19.3, and the Americas from 15.9 to 15.3, after a dip to 12.8 in 2020 that has since been undone. The world rate has also crept up since 2020, when it was 14.2.
 - **Where you live changes the odds enormously.** In 2023 the lowest rates were in the Maldives (0.9 deaths per 100,000), Singapore (1.4) and Norway (2.0); the UK had 2.5 and Japan 2.7. WHO's highest estimates are for North Korea (54), Haiti (42), Ghana (37), Nepal and Micronesia (36 each) and Kenya (35). Low-income countries average 22.5, high-income ones 8.7.
-- **Some countries cut their death rate by four fifths.** 65 of the 185 countries at least halved their rate between 2000 and 2023. Japan fell from 12.6 to 2.7, South Korea from 25.9 to 5.9 and Russia from 30.5 to 8.1. In 36 countries the rate rose, including Kenya (23 to 35), Bangladesh (12 to 20) and Paraguay (9 to 21).
+- **A few countries cut their death rate by four fifths or more:** Brunei, the United Arab Emirates, Mauritania, Iceland and Singapore. 65 of the 185 countries at least halved their rate between 2000 and 2023. Japan fell from 12.6 to 2.7, South Korea from 25.9 to 5.9 and Russia from 30.5 to 8.1. In 36 countries the rate rose, including Kenya (23 to 35), Bangladesh (12 to 20) and Paraguay (9 to 21).
 - **Men are three times as likely to die.** Worldwide 22.8 men and 7.4 women per 100,000 died on the roads in 2023.
 - **China and India account for two in five deaths.** WHO estimates 248,000 road deaths in China and 206,000 in India in 2021, out of 1.16 million.
 

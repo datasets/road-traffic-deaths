@@ -215,8 +215,8 @@
   "views": [
     {
       "name": "rates-by-region",
-      "title": "Europe has cut its road death rate by more than half since 2000; the Americas have barely moved",
-      "description": "Estimated road traffic deaths per 100,000 people, 2000 to 2023, WHO. Europe fell from 15.5 to 6.5, Africa from 26.3 to 19.3, the Americas from 15.9 to 15.3; the world from 19.3 to 15.2.",
+      "title": "Europe has cut its road death rate by more than half since 2000; the Americas fell, then rose back",
+      "description": "Estimated road traffic deaths per 100,000 people, 2000 to 2023, WHO. Europe fell from 15.5 to 6.5, Africa from 26.3 to 19.3, the world from 19.3 to 15.2. The Americas went from 15.9 to 12.8 in 2020, then back up to 15.3.",
       "resourceName": "aggregates-by-year",
       "specType": "plot",
       "spec": {
